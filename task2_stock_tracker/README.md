@@ -1,0 +1,1 @@
+TASK 2: Stock Portfolio Tracker — hardcoded prices e.g. {"AAPL": 180, "TSLA": 250}, user inputs name+quantity, total value, optional .txt/.csv save. Concepts: dictionary, input/output, arithmetic, file handling (optional).
