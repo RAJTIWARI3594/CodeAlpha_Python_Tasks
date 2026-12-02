@@ -1,5 +1,5 @@
 # LinkedIn draft (do not publish yet)
-I completed three CodeAlpha Python Programming tasks for my internship (Batch 20 Nov – 20 Dec 2026): Hangman Game (5 words, 6 wrong guesses), Stock Portfolio Tracker (hardcoded prices, .txt/.csv save), and a Basic Chatbot (hello/how are you/bye). Code and run instructions are in my GitHub repo: <REPO_LINK>
+I completed three CodeAlpha Python Programming tasks for my internship (Batch 20 Nov – 20 Dec 2026): Hangman Game (5 words, 6 wrong guesses), Stock Portfolio Tracker (hardcoded prices, .txt/.csv save), and a Basic Chatbot (hello/how are you/bye). Code and run instructions are in my GitHub repo: https://github.com/RAJTIWARI3594/CodeAlpha_Python_Tasks
 @CodeAlpha — thanks for the Python task set and mentorship.
 #CodeAlpha #Python #Internship #LearnInPublic
 
